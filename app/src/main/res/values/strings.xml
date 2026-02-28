@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ధాన్య లక్ష్మి</string>
+    <string name="add_product">Add Product</string>
+    <string name="edit_product">Edit Product</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="search_products_hint">Search by product name or barcode</string>
+    <string name="product_filters">Product Filters</string>
+    <string name="filter_all_categories">All Categories</string>
+    <string name="min_price">Min Price</string>
+    <string name="max_price">Max Price</string>
+    <string name="apply_filters">Apply</string>
+    <string name="clear_filters">Clear</string>
+    <string name="out_of_stock">This product is out of stock</string>
+    <string name="added_to_cart">Added to cart</string>
+    <string name="invalid_product_input">Enter valid product details</string>
+    <string name="no_products">No products yet. Tap Add Product to begin.</string>
+    <string name="products_title">Catalog</string>
+    <string name="products_subtitle">Fast selling, clean listing, image-ready items</string>
+
+    <string name="total_format">Total: %.2f</string>
+    <string name="total_initial">Total: 0.00</string>
+    <string name="cart_is_empty">Cart is empty</string>
+    <string name="complete_sale">Complete Sale</string>
+    <string name="sale_completed">Sale completed: #%1$d</string>
+    <string name="sale_failed">Failed to complete sale</string>
+    <string name="shop_name_default">My Store</string>
+    <string name="printer_permission_missing">Bluetooth permission is required for printer</string>
+    <string name="print_failed">Print failed</string>
+    <string name="print_success">Bill printed automatically</string>
+    <string name="print_skipped_no_printer">Sale completed. Bill not printed (no printer configured).</string>
+    <string name="print_skipped_not_paired">Sale completed. Bill not printed (configured printer not paired).</string>
+    <string name="print_skipped_no_permission">Sale completed. Bill not printed (Bluetooth permission missing).</string>
+    <string name="print_skipped_error">Sale completed. Bill not printed: %1$s</string>
+
+    <string name="products">Products</string>
+    <string name="cart">Cart</string>
+    <string name="sales">Sales</string>
+    <string name="settings">Settings</string>
+
+    <string name="sales_chart_label">Daily Revenue</string>
+    <string name="no_sales_to_export">No sales available to export</string>
+    <string name="share_csv">Share Detailed CSV</string>
+    <string name="today">Today</string>
+    <string name="week">7 Days</string>
+    <string name="month">30 Days</string>
+    <string name="filter_all">All</string>
+    <string name="filter_yesterday">Yesterday</string>
+    <string name="filter_15_days">15 Days</string>
+    <string name="filter_90_days">90 Days</string>
+    <string name="filter_year">This Year</string>
+    <string name="advanced_filters">Advanced Filters</string>
+    <string name="filter_sale_id">Sale ID</string>
+    <string name="filter_product_name">Product</string>
+    <string name="filter_category">Category</string>
+    <string name="select_start_date">Start Date</string>
+    <string name="select_end_date">End Date</string>
+    <string name="min_total">Min Total</string>
+    <string name="max_total">Max Total</string>
+    <string name="payment_all">All Payments</string>
+    <string name="reports_title">Revenue Insights</string>
+    <string name="reports_subtitle">Trend tracking for daily operations</string>
+    <string name="sales_filter_applied">Filter: %1$s</string>
+    <string name="transaction_details_title">Transaction #%1$d</string>
+    <string name="transaction_details_empty">No item details available for this transaction.</string>
+    <string name="csv_export_started">Preparing detailed CSV...</string>
+    <string name="csv_export_failed">Could not export detailed CSV</string>
+    <string name="invalid_total_range">Min total must be less than or equal to max total</string>
+    <string name="invalid_date_range">Start date must be before end date</string>
+
+    <string name="license_key">License Key</string>
+    <string name="device_id_label">Device ID (for license generation)</string>
+    <string name="device_id_placeholder">Loading device ID...</string>
+    <string name="copy_device_id">Copy Device ID</string>
+    <string name="device_id_copied">Device ID copied</string>
+    <string name="validate_license">Validate License</string>
+    <string name="license_valid">License: Valid</string>
+    <string name="license_invalid">License: Invalid</string>
+    <string name="license_required_message">యాప్ ఉపయోగించేందుకు ముందుగా లైసెన్స్ యాక్టివేట్ చేయండి.</string>
+    <string name="select_printer">Select Printer</string>
+    <string name="no_paired_printers">No paired Bluetooth printers found</string>
+    <string name="printer_saved">Printer saved: %1$s</string>
+    <string name="create_backup">Create Backup</string>
+    <string name="restore_backup">Restore Backup</string>
+    <string name="restore">Restore</string>
+    <string name="restore_backup_message">Restore full data from %1$s (products, stock, sales)? App restart is required after restore.</string>
+    <string name="backup_created">Full backup created (products, stock, sales)</string>
+    <string name="restore_complete_restart">Restore complete for products, stock, and sales. Please restart app.</string>
+
+    <string name="name">Name</string>
+    <string name="price">Price</string>
+    <string name="stock">Stock</string>
+    <string name="barcode">Barcode</string>
+    <string name="category">కేటగిరీ</string>
+    <string name="product_image">Product Image</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="change_photo">Change Photo</string>
+    <string name="remove_photo">Remove Photo</string>
+    <string name="no_photo_selected">No image selected</string>
+    <string name="product_image_fallback">%1$s</string>
+
+    <string name="menu_products">Products</string>
+    <string name="menu_cart">Cart</string>
+    <string name="menu_sales">Sales</string>
+    <string name="menu_settings">సెట్టింగ్స్</string>
+    <string name="menu_overview">హోమ్</string>
+    <string name="menu_crops">పంటలు</string>
+    <string name="overview">మొత్తం అవలోకనం</string>
+    <string name="overview_read_only">ఈ పేజీ చూడటానికి మాత్రమే. ఎడిట్ లేదు.</string>
+    <string name="crop_cards">పంట కార్డులు</string>
+    <string name="manage_crops">పంటల నిర్వహణ</string>
+    <string name="crop_management_hint">కొత్త పంట జోడించండి లేదా పంట వివరాలు తెరవండి.</string>
+    <string name="add_crop">పంట జోడించు</string>
+    <string name="crop_name">పంట పేరు</string>
+    <string name="season">సీజన్</string>
+    <string name="enter_crop_name">పంట పేరు ఇవ్వండి.</string>
+    <string name="tap_for_details">వివరాలకు ట్యాప్ చేయండి</string>
+    <string name="crop_not_found">పంట వివరాలు కనిపించలేదు.</string>
+    <string name="investment">ఇన్వెస్ట్‌మెంట్</string>
+    <string name="debt">బకాయి</string>
+    <string name="interest">వడ్డీ</string>
+    <string name="income">ఆదాయం</string>
+    <string name="net_result">నికర ఫలితం</string>
+    <string name="total_investment">మొత్తం ఇన్వెస్ట్‌మెంట్</string>
+    <string name="total_debt">మొత్తం బకాయి</string>
+    <string name="total_interest">మొత్తం వడ్డీ</string>
+    <string name="total_income">మొత్తం ఆదాయం</string>
+    <string name="total_loan_taken">మొత్తం తీసుకున్న రుణం</string>
+    <string name="add_investment">ఇన్వెస్ట్‌మెంట్ జోడించు</string>
+    <string name="add_loan">రుణం జోడించు</string>
+    <string name="record_loan_payment">రుణ చెల్లింపు నమోదు</string>
+    <string name="add_income">ఆదాయం జోడించు</string>
+    <string name="custom_category_optional">కస్టమ్ కేటగిరీ (ఐచ్ఛికం)</string>
+    <string name="select_category">కేటగిరీ ఎంచుకోండి.</string>
+    <string name="notes">గమనికలు</string>
+    <string name="amount">మొత్తం</string>
+    <string name="invalid_amount">సరైన మొత్తం ఇవ్వండి.</string>
+    <string name="loan_source">రుణ వనరు</string>
+    <string name="custom_source_option">కస్టమ్</string>
+    <string name="custom_source_optional">కస్టమ్ వనరు (ఐచ్ఛికం)</string>
+    <string name="enter_loan_source">రుణ వనరు నమోదు చేయండి.</string>
+    <string name="principal_amount">మూలధనం</string>
+    <string name="interest_rate">వడ్డీ శాతం (%)</string>
+    <string name="invalid_loan_input">రుణ వివరాలు తప్పుగా ఉన్నాయి.</string>
+    <string name="select_loan">రుణాన్ని ఎంచుకోండి</string>
+    <string name="payment_amount">చెల్లింపు మొత్తం</string>
+    <string name="income_source">ఆదాయం వనరు</string>
+    <string name="default_income_source">పంట ఆదాయం</string>
+    <string name="invalid_payment_input">చెల్లింపు వివరాలు సరైనవి కావు.</string>
+    <string name="no_open_loans">తెరిచి ఉన్న రుణాలు లేవు.</string>
+    <string name="select_date">తేదీ ఎంచుకోండి</string>
+    <string name="cancel">రద్దు</string>
+    <string name="profit">లాభం</string>
+    <string name="loss">నష్టం</string>
+    <string name="revenue_trend">ఆదాయం దిశ</string>
+    <string name="revenue_above_investment">ఆదాయం ఖర్చు కంటే ఎక్కువ</string>
+    <string name="revenue_below_investment">ఆదాయం ఖర్చు కంటే తక్కువ</string>
+    <string name="principal_with_value">మూలధనం: %1$s</string>
+    <string name="remaining_with_value">మిగిలినది: %1$s</string>
+    <string name="interest_with_value">వడ్డీ: %1$s</string>
+    <string name="loan_open">రుణం తెరిచి ఉంది</string>
+    <string name="loan_closed">రుణం ముగిసింది</string>
+    <string name="header_subtitle_active">రైతు ఆదాయం, రుణాలు, లాభం ఒకేచోట</string>
+    <string name="header_subtitle_license_required">లైసెన్స్ యాక్టివేట్ చేసి యాప్ ప్రారంభించండి</string>
+    <string name="no_crops">ఇప్పటికీ పంటలు లేవు. ముందుగా పంట జోడించండి.</string>
+    <string name="profile_details">రైతు వివరాలు</string>
+    <string name="farmer_name">రైతు పేరు</string>
+    <string name="farmer_phone">ఫోన్ నంబర్</string>
+    <string name="save_profile">ప్రొఫైల్ సేవ్</string>
+    <string name="profile_saved">ప్రొఫైల్ సేవ్ అయింది.</string>
+    <string name="license_and_security">లైసెన్స్ &amp; సెక్యూరిటీ</string>
+    <string name="activate_license">లైసెన్స్ యాక్టివేట్</string>
+    <string name="enter_license_key">లైసెన్స్ కీ ఇవ్వండి.</string>
+    <string name="license_activated">లైసెన్స్ యాక్టివేట్ అయింది.</string>
+    <string name="license_activation_failed">లైసెన్స్ యాక్టివేట్ కాలేదు.</string>
+    <string name="sync_and_language">సింక్ &amp; భాష</string>
+    <string name="language">భాష</string>
+    <string name="lang_telugu">తెలుగు</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी</string>
+    <string name="server_url">సర్వర్ URL</string>
+    <string name="save_settings">సెట్టింగ్స్ సేవ్</string>
+    <string name="settings_saved">సెట్టింగ్స్ సేవ్ అయ్యాయి.</string>
+    <string name="sync_now">ఇప్పుడే సింక్ చేయి</string>
+    <string name="sync_success">సింక్ విజయవంతంగా పూర్తైంది.</string>
+    <string name="sync_failed">సింక్ విఫలమైంది.</string>
+    <string name="last_sync_never">చివరి సింక్: ఇంకా లేదు</string>
+    <string name="last_sync_value">చివరి సింక్: %1$s</string>
+
+    <string-array name="season_options">
+        <item>ఖరీఫ్</item>
+        <item>రబీ</item>
+        <item>సమ్మర్</item>
+        <item>ఇతరము</item>
+    </string-array>
+
+    <string-array name="loan_source_options">
+        <item>బ్యాంక్</item>
+        <item>మనీ లెండర్</item>
+        <item>ఫ్రెండ్</item>
+        <item>సొసైటీ</item>
+        <item>@string/custom_source_option</item>
+    </string-array>
+
+    <string-array name="income_source_options">
+        <item>మార్కెట్ అమ్మకం</item>
+        <item>ప్రభుత్వం</item>
+        <item>మిడిల్‌మ్యాన్</item>
+        <item>ఇతరము</item>
+    </string-array>
+
+    <string name="stock_format">Stock: %1$d</string>
+    <string name="price_format">$ %1$.2f</string>
+    <string name="qty_format">Qty: %1$d</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="sales_total_short">Total Sales</string>
+    <string name="sales_count_short">Bills</string>
+    <string name="avg_bill_short">Avg Bill</string>
+</resources>
+
+

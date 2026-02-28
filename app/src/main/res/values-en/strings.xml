@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dhaanya Lakshmi</string>
+    <string name="menu_overview">Home</string>
+    <string name="menu_crops">Crops</string>
+    <string name="menu_settings">Settings</string>
+    <string name="license_required_message">Activate license in Settings to use this app.</string>
+    <string name="overview">Farm Overview</string>
+    <string name="overview_read_only">Read-only dashboard page.</string>
+    <string name="crop_cards">Crop Cards</string>
+    <string name="manage_crops">Manage Crops</string>
+    <string name="crop_management_hint">Add crop and open crop details.</string>
+    <string name="add_crop">Add Crop</string>
+    <string name="crop_name">Crop Name</string>
+    <string name="season">Season</string>
+    <string name="enter_crop_name">Enter crop name.</string>
+    <string name="tap_for_details">Tap for details</string>
+    <string name="crop_not_found">Crop not found.</string>
+    <string name="investment">Investment</string>
+    <string name="debt">Debt</string>
+    <string name="interest">Interest</string>
+    <string name="income">Income</string>
+    <string name="net_result">Net Result</string>
+    <string name="total_investment">Total Investment</string>
+    <string name="total_debt">Total Debt</string>
+    <string name="total_interest">Total Interest</string>
+    <string name="total_income">Total Income</string>
+    <string name="total_loan_taken">Total Loan Taken</string>
+    <string name="add_investment">Add Investment</string>
+    <string name="add_loan">Add Loan</string>
+    <string name="record_loan_payment">Record Loan Payment</string>
+    <string name="add_income">Add Income</string>
+    <string name="category">Category</string>
+    <string name="custom_category_optional">Custom category (optional)</string>
+    <string name="select_category">Select category.</string>
+    <string name="notes">Notes</string>
+    <string name="amount">Amount</string>
+    <string name="invalid_amount">Enter valid amount.</string>
+    <string name="loan_source">Loan Source</string>
+    <string name="custom_source_option">Custom</string>
+    <string name="custom_source_optional">Custom source (optional)</string>
+    <string name="enter_loan_source">Enter loan source.</string>
+    <string name="principal_amount">Principal Amount</string>
+    <string name="interest_rate">Interest Rate (%)</string>
+    <string name="invalid_loan_input">Invalid loan details.</string>
+    <string name="select_loan">Select Loan</string>
+    <string name="payment_amount">Payment Amount</string>
+    <string name="income_source">Income Source</string>
+    <string name="default_income_source">Crop Income</string>
+    <string name="invalid_payment_input">Invalid payment details.</string>
+    <string name="no_open_loans">No open loans.</string>
+    <string name="select_date">Select Date</string>
+    <string name="cancel">Cancel</string>
+    <string name="profit">Profit</string>
+    <string name="loss">Loss</string>
+    <string name="revenue_trend">Revenue Trend</string>
+    <string name="revenue_above_investment">Revenue is above investment</string>
+    <string name="revenue_below_investment">Revenue is below investment</string>
+    <string name="principal_with_value">Principal: %1$s</string>
+    <string name="remaining_with_value">Remaining: %1$s</string>
+    <string name="interest_with_value">Interest: %1$s</string>
+    <string name="loan_open">Loan Open</string>
+    <string name="loan_closed">Loan Closed</string>
+    <string name="header_subtitle_active">Farm investment, debt and profit in one place</string>
+    <string name="header_subtitle_license_required">Activate license to continue</string>
+    <string name="no_crops">No crops yet. Add your first crop.</string>
+    <string name="profile_details">Farmer Profile</string>
+    <string name="farmer_name">Farmer Name</string>
+    <string name="farmer_phone">Phone Number</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="profile_saved">Profile saved.</string>
+    <string name="license_and_security">License &amp; Security</string>
+    <string name="activate_license">Activate License</string>
+    <string name="enter_license_key">Enter license key.</string>
+    <string name="license_activated">License activated.</string>
+    <string name="license_activation_failed">License activation failed.</string>
+    <string name="sync_and_language">Sync &amp; Language</string>
+    <string name="language">Language</string>
+    <string name="lang_telugu">Telugu</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">Hindi</string>
+    <string name="server_url">Server URL</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="settings_saved">Settings saved.</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="sync_success">Sync completed.</string>
+    <string name="sync_failed">Sync failed.</string>
+    <string name="last_sync_never">Last sync: never</string>
+    <string name="last_sync_value">Last sync: %1$s</string>
+
+    <string-array name="season_options">
+        <item>Kharif</item>
+        <item>Rabi</item>
+        <item>Summer</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="loan_source_options">
+        <item>Bank</item>
+        <item>Money Lender</item>
+        <item>Friend</item>
+        <item>Society</item>
+        <item>@string/custom_source_option</item>
+    </string-array>
+
+    <string-array name="income_source_options">
+        <item>Market Sale</item>
+        <item>Government</item>
+        <item>Middleman</item>
+        <item>Other</item>
+    </string-array>
+</resources>
+
